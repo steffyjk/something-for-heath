@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PulseDesk Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="settings-page">
+    <header class="header">
+      <h1>PulseDesk Settings</h1>
+      <p class="subtitle">Customize your break reminders</p>
+    </header>
+
+    <main class="settings-container">
+      <!-- Focus & Breaks -->
+      <section class="settings-section">
+        <h2>Focus & Breaks</h2>
+
+        <div class="setting-item">
+          <div class="setting-info">
+            <label for="focusThreshold">Focus threshold</label>
+            <p class="setting-desc">How long to focus before suggesting a break (5-180 min)</p>
+          </div>
+          <div class="setting-control">
+            <input type="number" id="focusThreshold" min="5" max="180" step="1" value="45" class="number-input">
+            <span class="input-suffix">min</span>
+          </div>
+        </div>
+
+        <div class="setting-item">
+          <div class="setting-info">
+            <label for="breakDuration">Suggested break duration</label>
+            <p class="setting-desc">Recommended length for each break</p>
+          </div>
+          <div class="setting-control">
+            <input type="range" id="breakDuration" min="2" max="15" step="1" value="5">
+            <span class="range-value" id="breakDurationValue">5 min</span>
+          </div>
+        </div>
+
+        <div class="setting-item">
+          <div class="setting-info">
+            <label for="pomodoroMode">Pomodoro mode</label>
+            <p class="setting-desc">Use strict timed intervals instead of smart detection</p>
+          </div>
+          <div class="setting-control">
+            <label class="toggle">
+              <input type="checkbox" id="pomodoroMode">
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="setting-item pomodoro-options" id="pomodoroOptions">
+          <div class="setting-info">
+            <label for="pomodoroInterval">Pomodoro interval</label>
+            <p class="setting-desc">Work/break cycle duration</p>
+          </div>
+          <div class="setting-control">
+            <select id="pomodoroInterval">
+              <option value="25/5">25 min work / 5 min break</option>
+              <option value="50/10">50 min work / 10 min break</option>
+              <option value="90/20">90 min work / 20 min break</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <!-- Notifications -->
+      <section class="settings-section">
+        <h2>Notifications</h2>
+
+        <div class="setting-item">
+          <div class="setting-info">
+            <label for="notificationsEnabled">Break notifications</label>
+            <p class="setting-desc">Show system notifications when it's time for a break</p>
+          </div>
+          <div class="setting-control">
+            <label class="toggle">
+              <input type="checkbox" id="notificationsEnabled" checked>
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="setting-item">
+          <div class="setting-info">
+            <label for="soundEnabled">Sound alerts</label>
+            <p class="setting-desc">Play a subtle sound when break is due</p>
+          </div>
+          <div class="setting-control">
+            <label class="toggle">
+              <input type="checkbox" id="soundEnabled">
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="setting-item">
+          <div class="setting-info">
+            <label for="soundType">Alert sound</label>
+            <p class="setting-desc">Choose your notification sound</p>
+          </div>
+          <div class="setting-control">
+            <select id="soundType">
+              <option value="chime">Gentle chime</option>
+              <option value="bell">Soft bell</option>
+              <option value="water">Water drop</option>
+              <option value="none">None</option>
+            </select>
+            <button class="btn-small" id="testSound">Test</button>
+          </div>
+        </div>
+
+        <div class="setting-item">
+          <div class="setting-info">
+            <label for="dimmerEnabled">Screen dimmer</label>
+            <p class="setting-desc">Gently dim the screen when break is due</p>
+          </div>
+          <div class="setting-control">
+            <label class="toggle">
+              <input type="checkbox" id="dimmerEnabled">
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <!-- Smart Features -->
+      <section class="settings-section">
+        <h2>Smart Features</h2>
+
+        <div class="setting-item">
+          <div class="setting-info">
+            <label for="meetingDetection">Meeting detection</label>
+            <p class="setting-desc">Pause reminders during video calls (Meet, Zoom, Teams)</p>
+          </div>
+          <div class="setting-control">
+            <label class="toggle">
+              <input type="checkbox" id="meetingDetection" checked>
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="setting-item">
+          <div class="setting-info">
+            <label for="smartTiming">Smart break timing</label>
+            <p class="setting-desc">Wait for natural pauses (tab switches) to suggest breaks</p>
+          </div>
+          <div class="setting-control">
+            <label class="toggle">
+              <input type="checkbox" id="smartTiming" checked>
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="setting-item">
+          <div class="setting-info">
+            <label for="exerciseSuggestions">Break activity suggestions</label>
+            <p class="setting-desc">Show stretch and movement ideas during breaks</p>
+          </div>
+          <div class="setting-control">
+            <label class="toggle">
+              <input type="checkbox" id="exerciseSuggestions" checked>
+              <span class="toggle-slider"></span>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <!-- Appearance -->
+      <section class="settings-section">
+        <h2>Appearance</h2>
+
+        <div class="setting-item">
+          <div class="setting-info">
+            <label for="theme">Theme</label>
+            <p class="setting-desc">Choose your preferred color scheme</p>
+          </div>
+          <div class="setting-control">
+            <select id="theme">
+              <option value="dark">Dark</option>
+              <option value="light">Light</option>
+              <option value="system">System default</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <!-- Data -->
+      <section class="settings-section">
+        <h2>Data</h2>
+
+        <div class="setting-item">
+          <div class="setting-info">
+            <label>Export data</label>
+            <p class="setting-desc">Download your activity history as JSON</p>
+          </div>
+          <div class="setting-control">
+            <button class="btn-secondary" id="exportData">Export</button>
+          </div>
+        </div>
+
+        <div class="setting-item">
+          <div class="setting-info">
+            <label>Reset all data</label>
+            <p class="setting-desc">Clear all tracking history and start fresh</p>
+          </div>
+          <div class="setting-control">
+            <button class="btn-danger" id="resetData">Reset</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>PulseDesk v1.1.0 — <a href="http://localhost:5173" target="_blank">Open Dashboard</a></p>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="options.js"></script>
+</body>
+</html>

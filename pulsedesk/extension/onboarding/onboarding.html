@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to PulseDesk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="onboarding.css">
+</head>
+<body>
+  <div class="onboarding">
+    <!-- Step 1: Welcome -->
+    <div class="step active" data-step="1">
+      <div class="step-icon">🎯</div>
+      <h1>Welcome to PulseDesk</h1>
+      <p class="step-desc">
+        Smart break reminders that respect your flow.
+        We'll help you take better breaks without interrupting your best work.
+      </p>
+      <button class="btn-primary" data-action="next">Get Started</button>
+    </div>
+
+    <!-- Step 2: How it works -->
+    <div class="step" data-step="2">
+      <div class="step-icon">⚡</div>
+      <h1>How it works</h1>
+      <div class="features">
+        <div class="feature">
+          <span class="feature-icon">👀</span>
+          <div>
+            <h3>We watch your rhythm</h3>
+            <p>Track tab switches and idle time — never what you type or view</p>
+          </div>
+        </div>
+        <div class="feature">
+          <span class="feature-icon">🧠</span>
+          <div>
+            <h3>Smart timing</h3>
+            <p>After 45+ min of focus, we wait for a natural pause to suggest a break</p>
+          </div>
+        </div>
+        <div class="feature">
+          <span class="feature-icon">🧘</span>
+          <div>
+            <h3>Movement suggestions</h3>
+            <p>Quick stretches and exercises to keep you feeling good</p>
+          </div>
+        </div>
+      </div>
+      <div class="btn-group">
+        <button class="btn-secondary" data-action="prev">Back</button>
+        <button class="btn-primary" data-action="next">Continue</button>
+      </div>
+    </div>
+
+    <!-- Step 3: Privacy -->
+    <div class="step" data-step="3">
+      <div class="step-icon">🔒</div>
+      <h1>Privacy first</h1>
+      <div class="privacy-list">
+        <div class="privacy-item">
+          <span class="check">✓</span>
+          <p>All data stays on your device</p>
+        </div>
+        <div class="privacy-item">
+          <span class="check">✓</span>
+          <p>We never see what you type or view</p>
+        </div>
+        <div class="privacy-item">
+          <span class="check">✓</span>
+          <p>No accounts, no cloud sync required</p>
+        </div>
+        <div class="privacy-item">
+          <span class="check">✓</span>
+          <p>Open source — audit the code yourself</p>
+        </div>
+      </div>
+      <div class="btn-group">
+        <button class="btn-secondary" data-action="prev">Back</button>
+        <button class="btn-primary" data-action="next">Continue</button>
+      </div>
+    </div>
+
+    <!-- Step 4: Quick setup -->
+    <div class="step" data-step="4">
+      <div class="step-icon">⚙️</div>
+      <h1>Quick setup</h1>
+      <p class="step-desc">Choose your preferences (you can change these anytime)</p>
+
+      <div class="setting-group">
+        <label>How long do you like to focus?</label>
+        <div class="radio-group">
+          <label class="radio-option">
+            <input type="radio" name="focus" value="25" />
+            <span>25 min</span>
+          </label>
+          <label class="radio-option selected">
+            <input type="radio" name="focus" value="45" checked />
+            <span>45 min</span>
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="focus" value="60" />
+            <span>60 min</span>
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="focus" value="90" />
+            <span>90 min</span>
+          </label>
+          <label class="radio-option custom-option">
+            <input type="radio" name="focus" value="custom" />
+            <span>Custom</span>
+          </label>
+        </div>
+        <div class="custom-input-group" id="customFocusGroup">
+          <input type="number" id="customFocusInput" min="5" max="180" placeholder="Enter minutes" />
+          <span class="input-suffix">min</span>
+        </div>
+      </div>
+
+      <div class="setting-group">
+        <label>Notification style</label>
+        <div class="radio-group vertical">
+          <label class="radio-option selected">
+            <input type="radio" name="notif" value="smart" checked />
+            <div>
+              <span>Smart notifications</span>
+              <small>Wait for natural pauses</small>
+            </div>
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="notif" value="immediate" />
+            <div>
+              <span>Immediate</span>
+              <small>Notify right when time is up</small>
+            </div>
+          </label>
+        </div>
+      </div>
+
+      <div class="btn-group">
+        <button class="btn-secondary" data-action="prev">Back</button>
+        <button class="btn-primary" data-action="complete">Finish Setup</button>
+      </div>
+    </div>
+
+    <!-- Step 5: Done -->
+    <div class="step" data-step="5">
+      <div class="step-icon">🎉</div>
+      <h1>You're all set!</h1>
+      <p class="step-desc">
+        PulseDesk is now running in the background.
+        You'll see the icon in your toolbar — click it anytime to check your stats.
+      </p>
+      <div class="done-tips">
+        <div class="tip">
+          <span class="tip-icon">💡</span>
+          <p>Look for the <strong>!</strong> badge when it's time for a break</p>
+        </div>
+        <div class="tip">
+          <span class="tip-icon">📊</span>
+          <p>Visit the dashboard to see your focus trends over time</p>
+        </div>
+      </div>
+      <button class="btn-primary" data-action="dashboard">Open Dashboard</button>
+      <button class="btn-link" data-action="close">Close this tab</button>
+    </div>
+
+    <!-- Progress dots -->
+    <div class="progress-dots">
+      <span class="dot active" data-step="1"></span>
+      <span class="dot" data-step="2"></span>
+      <span class="dot" data-step="3"></span>
+      <span class="dot" data-step="4"></span>
+      <span class="dot" data-step="5"></span>
+    </div>
+  </div>
+
+  <script src="onboarding.js"></script>
+</body>
+</html>

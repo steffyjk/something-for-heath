@@ -1,0 +1,154 @@
+{
+  "quick": [
+    {
+      "id": "stand",
+      "name": "Stand Up",
+      "duration": 10,
+      "description": "Simply stand up from your chair and shake out your legs",
+      "icon": "🧍"
+    },
+    {
+      "id": "water",
+      "name": "Get Water",
+      "duration": 30,
+      "description": "Walk to get a glass of water. Hydration matters!",
+      "icon": "💧"
+    },
+    {
+      "id": "window",
+      "name": "Look Outside",
+      "duration": 20,
+      "description": "Walk to a window and look at something far away for 20 seconds",
+      "icon": "🪟"
+    },
+    {
+      "id": "breathe",
+      "name": "Deep Breaths",
+      "duration": 30,
+      "description": "Take 5 slow, deep breaths. In through nose, out through mouth",
+      "icon": "🌬️"
+    }
+  ],
+  "stretches": [
+    {
+      "id": "neck-rolls",
+      "name": "Neck Rolls",
+      "duration": 30,
+      "description": "Slowly roll your head in a circle, 5 times each direction",
+      "icon": "🔄",
+      "steps": [
+        "Drop your chin to your chest",
+        "Slowly roll your head to the right",
+        "Continue back and to the left",
+        "Complete 5 circles, then reverse"
+      ]
+    },
+    {
+      "id": "shoulder-shrugs",
+      "name": "Shoulder Shrugs",
+      "duration": 20,
+      "description": "Raise shoulders to ears, hold, release. Repeat 10 times",
+      "icon": "💪",
+      "steps": [
+        "Sit or stand up straight",
+        "Raise both shoulders toward your ears",
+        "Hold for 2 seconds",
+        "Release and repeat 10 times"
+      ]
+    },
+    {
+      "id": "wrist-circles",
+      "name": "Wrist Circles",
+      "duration": 20,
+      "description": "Rotate your wrists in circles to relieve tension",
+      "icon": "🤲",
+      "steps": [
+        "Extend your arms in front of you",
+        "Make fists with both hands",
+        "Rotate wrists clockwise 10 times",
+        "Then counter-clockwise 10 times"
+      ]
+    },
+    {
+      "id": "chest-opener",
+      "name": "Chest Opener",
+      "duration": 30,
+      "description": "Open up your chest and counteract hunching",
+      "icon": "🫁",
+      "steps": [
+        "Stand up and clasp hands behind your back",
+        "Straighten arms and lift slightly",
+        "Open your chest and look up",
+        "Hold for 15-20 seconds"
+      ]
+    },
+    {
+      "id": "seated-twist",
+      "name": "Seated Twist",
+      "duration": 30,
+      "description": "Gentle spinal twist while seated",
+      "icon": "🔃",
+      "steps": [
+        "Sit up straight in your chair",
+        "Place right hand on left knee",
+        "Twist gently to the left, look over shoulder",
+        "Hold 15 seconds, then switch sides"
+      ]
+    },
+    {
+      "id": "eye-rest",
+      "name": "Eye Rest (20-20-20)",
+      "duration": 20,
+      "description": "Rest your eyes by looking at something 20 feet away",
+      "icon": "👀",
+      "steps": [
+        "Look away from your screen",
+        "Focus on something 20 feet away",
+        "Keep looking for 20 seconds",
+        "Blink several times when done"
+      ]
+    },
+    {
+      "id": "calf-raises",
+      "name": "Calf Raises",
+      "duration": 30,
+      "description": "Get blood flowing in your legs",
+      "icon": "🦵",
+      "steps": [
+        "Stand behind your chair for balance",
+        "Rise up onto your toes",
+        "Hold for 2 seconds",
+        "Lower down and repeat 15 times"
+      ]
+    },
+    {
+      "id": "hip-flexor",
+      "name": "Hip Flexor Stretch",
+      "duration": 40,
+      "description": "Release tight hip flexors from sitting",
+      "icon": "🧘",
+      "steps": [
+        "Stand and take a big step back with right foot",
+        "Bend left knee, keeping right leg straight",
+        "Push hips forward slightly",
+        "Hold 20 seconds, switch sides"
+      ]
+    }
+  ],
+  "walks": [
+    {
+      "id": "mini-walk",
+      "name": "Mini Walk",
+      "duration": 60,
+      "description": "Take a short walk around your space",
+      "icon": "🚶"
+    },
+    {
+      "id": "stairs",
+      "name": "Take the Stairs",
+      "duration": 120,
+      "description": "Walk up and down a flight of stairs",
+      "icon": "🪜"
+    }
+  ]
+}
